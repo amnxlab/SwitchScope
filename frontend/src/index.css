@@ -1,0 +1,152 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Light theme (default) */
+  --bg-primary: #f8fafc;
+  --bg-secondary: #ffffff;
+  --bg-tertiary: #f1f5f9;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #94a3b8;
+  --border-color: #e2e8f0;
+  --accent-color: #1f73b3;
+  --accent-hover: #175a8c;
+  --accent-soft: #eef6ff;
+  --danger-color: #dc2626;
+  --success-color: #16a34a;
+  --warning-color: #d97706;
+}
+
+html[data-theme="dark"] {
+  --bg-primary: #0f172a;
+  --bg-secondary: #1e293b;
+  --bg-tertiary: #334155;
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --border-color: #334155;
+  --accent-color: #38bdf8;
+  --accent-hover: #0ea5e9;
+  --accent-soft: #0c4a6e;
+  --danger-color: #f87171;
+  --success-color: #4ade80;
+  --warning-color: #fbbf24;
+}
+
+html[data-theme="midnight"] {
+  --bg-primary: #020617;
+  --bg-secondary: #0f172a;
+  --bg-tertiary: #1e293b;
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #64748b;
+  --border-color: #1e293b;
+  --accent-color: #818cf8;
+  --accent-hover: #6366f1;
+  --accent-soft: #312e81;
+  --danger-color: #f87171;
+  --success-color: #34d399;
+  --warning-color: #fbbf24;
+}
+
+html[data-theme="slate"] {
+  --bg-primary: #1e293b;
+  --bg-secondary: #334155;
+  --bg-tertiary: #475569;
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --border-color: #475569;
+  --accent-color: #2dd4bf;
+  --accent-hover: #14b8a6;
+  --accent-soft: #134e4a;
+  --danger-color: #fca5a5;
+  --success-color: #86efac;
+  --warning-color: #fde047;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.app-shell {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+/* Components that should use theme variables */
+.settings-card,
+section.rounded-lg {
+  background: var(--bg-secondary);
+  border-color: var(--border-color);
+  color: var(--text-primary);
+}
+
+.theme-select {
+  background: var(--bg-secondary);
+  border-color: var(--border-color);
+  color: var(--text-primary);
+}
+
+.theme-active {
+  background: var(--accent-color);
+  color: white;
+}
+
+/* ---------------------------------------------------------------------------
+   Theme overrides for existing Tailwind classes used across the app.
+   This lets the app respond to theme changes without rewriting every component.
+   --------------------------------------------------------------------------- */
+
+[data-theme="dark"],
+[data-theme="midnight"],
+[data-theme="slate"] {
+  /* Backgrounds */
+  .bg-slate-50 { background-color: var(--bg-primary) !important; }
+  .bg-slate-100 { background-color: var(--bg-tertiary) !important; }
+  .bg-white { background-color: var(--bg-secondary) !important; }
+  .bg-slate-200 { background-color: var(--bg-tertiary) !important; }
+
+  /* Text */
+  .text-slate-900 { color: var(--text-primary) !important; }
+  .text-slate-800 { color: var(--text-primary) !important; }
+  .text-slate-700 { color: var(--text-secondary) !important; }
+  .text-slate-600 { color: var(--text-secondary) !important; }
+  .text-slate-500 { color: var(--text-muted) !important; }
+  .text-slate-400 { color: var(--text-muted) !important; }
+  .text-slate-300 { color: var(--text-muted) !important; }
+
+  /* Borders */
+  .border-slate-200 { border-color: var(--border-color) !important; }
+  .border-slate-300 { border-color: var(--border-color) !important; }
+  .ring-slate-200 { --tw-ring-color: var(--border-color) !important; }
+
+  /* Hover backgrounds */
+  .hover\:bg-slate-50:hover { background-color: var(--bg-tertiary) !important; }
+  .hover\:bg-slate-100:hover { background-color: var(--bg-tertiary) !important; }
+  .hover\:text-slate-600:hover { color: var(--text-secondary) !important; }
+
+  /* Inputs */
+  input, textarea, select {
+    background-color: var(--bg-secondary);
+    color: var(--text-primary);
+    border-color: var(--border-color);
+  }
+  input::placeholder, textarea::placeholder {
+    color: var(--text-muted);
+  }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: var(--text-muted); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--text-secondary); }

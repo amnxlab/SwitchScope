@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Local config (contains API keys)
+backend/config.json
+config.json
+
+# Data + vector stores (do not commit customer documents)
+data/
+chromadb/
+backend/data/
+backend/chromadb/
+*.sqlite
+*.db
+backend/cache/
+
+# Logs
+*.log
+logs/
+
+# Node / frontend
+node_modules/
+frontend/dist/
+frontend/node_modules/
+.vite/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Test / eval artifacts
+backend/tests/eval/eval_report.*
+.pytest_cache/
+.coverage
+htmlcov/
+
+# MCP client config (may contain local paths)
+claude_desktop_config.json

@@ -1,0 +1,33 @@
+{
+  "data_paths": {
+    "specs":    "C:/Switchgear/data/specs",
+    "quotes":   "C:/Switchgear/data/quotes",
+    "bom":      "C:/Switchgear/data/bom",
+    "drawings": "C:/Switchgear/data/drawings",
+    "notes":    "C:/Switchgear/data/notes"
+  },
+  "chromadb_path": "C:/Switchgear/chromadb",
+  "project": "default",
+  "llm": {
+    "provider": "openai",
+    "openai":    { "api_key": "", "model": "gpt-4o" },
+    "gemini":    { "api_key": "", "model": "gemini-2.0-flash" },
+    "claude":    { "api_key": "", "model": "claude-3-7-sonnet-latest" },
+    "opencode":  { "api_key": "", "model": "opencode-go/glm-5.2", "base_url": "" }
+  },
+  "embedding": {
+    "provider": "openai",
+    "model": "text-embedding-3-small",
+    "cache_path": "C:/Switchgear/cache/embeddings.db"
+  },
+  "reranker": { "model": "bce-reranker-base_v1" },
+  "offline_mode": false,
+  "chunk_size_tokens": 600,
+  "chunk_overlap_tokens": 100,
+  "parent_chunk_tokens": 1500,
+  "retrieval_top_k": 5,
+  "retrieval_candidate_k": 20,
+  "max_context_tokens": 12000,
+  "max_tokens_per_query": 8000,
+  "watch_data_folders": true
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "question": "What is the rated voltage of the switchgear?",
+    "expected_files": ["sample_spec.txt"],
+    "expected_answer_keywords": ["12 kV", "12kV", "rated voltage"],
+    "expected_doc_type": "specs"
+  },
+  {
+    "question": "What is the busbar current rating?",
+    "expected_files": ["sample_spec.txt"],
+    "expected_answer_keywords": ["3150 A", "3150A", "busbar"],
+    "expected_doc_type": "specs"
+  },
+  {
+    "question": "What is the short-circuit withstand current?",
+    "expected_files": ["sample_spec.txt"],
+    "expected_answer_keywords": ["40 kA", "40kA", "short-circuit", "short circuit"],
+    "expected_doc_type": "specs"
+  },
+  {
+    "question": "What standards does this switchgear comply with?",
+    "expected_files": ["sample_spec.txt"],
+    "expected_answer_keywords": ["IEC 62271", "IEC62271", "62271-200"],
+    "expected_doc_type": "specs"
+  },
+  {
+    "question": "What type of circuit breaker is used?",
+    "expected_files": ["sample_spec.txt"],
+    "expected_answer_keywords": ["vacuum", "VCB"],
+    "expected_doc_type": "specs"
+  },
+  {
+    "question": "What is the rated frequency?",
+    "expected_files": ["sample_spec.txt"],
+    "expected_answer_keywords": ["50 Hz", "50Hz"],
+    "expected_doc_type": "specs"
+  },
+  {
+    "question": "What is the insulation level or BIL?",
+    "expected_files": ["sample_spec.txt"],
+    "expected_answer_keywords": ["125 kV", "125kV", "BIL", "insulation"],
+    "expected_doc_type": "specs"
+  }
+]

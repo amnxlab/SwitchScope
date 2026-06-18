@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "switchscope": {
+      "command": "python",
+      "args": ["-m", "app.mcp.server"],
+      "cwd": "C:/Users/ahmed.amin/Documents/Github/SwitchScope/backend",
+      "env": {
+        "SWITCHSCOPE_CONFIG": "C:/Users/ahmed.amin/Documents/Github/SwitchScope/backend/config.json",
+        "PYTHONPATH": "C:/Users/ahmed.amin/Documents/Github/SwitchScope/backend"
+      }
+    }
+  }
+}
